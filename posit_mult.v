@@ -78,3 +78,8 @@ assign out = inf|zero|(~mult_mN[2*(N-es)+1]) ? {inf,{N-1{1'b0}}} : {mult_s, tmp1
 
 endmodule
 
+
+
+
+
+
